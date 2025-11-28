@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+*.jar
+
+# Build directories
+target/
+build/
+out/
+bin/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database files (если есть локальная БД)
+*.db
+*.sqlite
